@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:24:48.372520+00:00",
+  "generated_at": "2026-12-19T16:27:05.627156+00:00",
   "model_version": "1.0.0",
   "data_sources_status": {
     "open_meteo": "ok",
@@ -31,7 +31,7 @@
           "Low rainfall",
           "Dry soil conditions"
         ],
-        "rainfall_24h_mm": 1.8,
+        "rainfall_24h_mm": 0.3,
         "rainfall_3d_mm": 2.1,
         "rainfall_7d_mm": 4.5,
         "forecast_24h_mm": 0.0,
@@ -128,7 +128,7 @@
           "Poor drainage infrastructure",
           "Low elevation (9.0 m)"
         ],
-        "rainfall_24h_mm": 1.8,
+        "rainfall_24h_mm": 0.3,
         "rainfall_3d_mm": 2.1,
         "rainfall_7d_mm": 4.5,
         "forecast_24h_mm": 0.0,
@@ -229,7 +229,7 @@
           "Low rainfall",
           "Dry soil conditions"
         ],
-        "rainfall_24h_mm": 1.8,
+        "rainfall_24h_mm": 0.3,
         "rainfall_3d_mm": 2.1,
         "rainfall_7d_mm": 4.5,
         "forecast_24h_mm": 0.0,
@@ -324,7 +324,7 @@
           "Low rainfall",
           "Dry soil conditions"
         ],
-        "rainfall_24h_mm": 2.0,
+        "rainfall_24h_mm": 0.3,
         "rainfall_3d_mm": 2.3,
         "rainfall_7d_mm": 4.0,
         "forecast_24h_mm": 0.0,
@@ -422,13 +422,13 @@
           "Low elevation (7.5 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 1.2,
+        "rainfall_24h_mm": 0.1,
         "rainfall_3d_mm": 1.6,
         "rainfall_7d_mm": 4.0,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.14,
+        "soil_moisture": 0.15,
         "soil_moisture_deep": 0.23,
         "river_discharge_ratio": 0.0
       },
@@ -529,14 +529,14 @@
           "Low elevation (8.0 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 1.4,
+        "rainfall_24h_mm": 0.2,
         "rainfall_3d_mm": 1.9,
         "rainfall_7d_mm": 4.7,
-        "forecast_24h_mm": 0.1,
+        "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
         "soil_moisture": 0.13,
-        "soil_moisture_deep": 0.17,
+        "soil_moisture_deep": 0.18,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -635,13 +635,13 @@
           "Poor drainage infrastructure",
           "Low elevation (9.5 m)"
         ],
-        "rainfall_24h_mm": 2.0,
+        "rainfall_24h_mm": 0.5,
         "rainfall_3d_mm": 2.5,
         "rainfall_7d_mm": 4.9,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.15,
+        "soil_moisture": 0.16,
         "soil_moisture_deep": 0.21,
         "river_discharge_ratio": 0.0
       },
@@ -738,7 +738,7 @@
           "Poor drainage infrastructure",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 2.0,
+        "rainfall_24h_mm": 0.3,
         "rainfall_3d_mm": 2.3,
         "rainfall_7d_mm": 4.0,
         "forecast_24h_mm": 0.0,
@@ -840,7 +840,7 @@
           "Dry soil conditions",
           "Poor drainage infrastructure"
         ],
-        "rainfall_24h_mm": 2.0,
+        "rainfall_24h_mm": 0.3,
         "rainfall_3d_mm": 2.3,
         "rainfall_7d_mm": 4.0,
         "forecast_24h_mm": 0.0,
@@ -941,7 +941,7 @@
           "Low elevation (7.0 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 2.2,
+        "rainfall_24h_mm": 0.6,
         "rainfall_3d_mm": 2.4,
         "rainfall_7d_mm": 5.2,
         "forecast_24h_mm": 0.0,
@@ -1048,13 +1048,13 @@
           "Low elevation (8.5 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 2.0,
+        "rainfall_24h_mm": 0.5,
         "rainfall_3d_mm": 2.5,
         "rainfall_7d_mm": 4.9,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.15,
+        "soil_moisture": 0.16,
         "soil_moisture_deep": 0.21,
         "river_discharge_ratio": 0.0
       },
@@ -1155,14 +1155,14 @@
           "Low elevation (6.5 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 1.4,
+        "rainfall_24h_mm": 0.2,
         "rainfall_3d_mm": 1.9,
         "rainfall_7d_mm": 4.7,
-        "forecast_24h_mm": 0.1,
+        "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
         "soil_moisture": 0.13,
-        "soil_moisture_deep": 0.17,
+        "soil_moisture_deep": 0.18,
         "river_discharge_ratio": 0.0
       },
       "forecast": {
@@ -1262,13 +1262,13 @@
           "Low elevation (9.0 m)",
           "High flood history area"
         ],
-        "rainfall_24h_mm": 1.2,
+        "rainfall_24h_mm": 0.1,
         "rainfall_3d_mm": 1.6,
         "rainfall_7d_mm": 4.0,
         "forecast_24h_mm": 0.0,
         "forecast_48h_mm": 0.0,
         "forecast_72h_mm": 0.0,
-        "soil_moisture": 0.14,
+        "soil_moisture": 0.15,
         "soil_moisture_deep": 0.23,
         "river_discharge_ratio": 0.0
       },
@@ -1366,7 +1366,7 @@
           "Low rainfall",
           "Dry soil conditions"
         ],
-        "rainfall_24h_mm": 1.8,
+        "rainfall_24h_mm": 0.3,
         "rainfall_3d_mm": 2.1,
         "rainfall_7d_mm": 4.5,
         "forecast_24h_mm": 0.0,
